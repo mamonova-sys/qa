@@ -6,10 +6,21 @@ import org.junit.jupiter.api.Test;
 import org.openqa.selenium.By;
 import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebElement;
+import java.util.ArrayList;
 
-import java.security.Key;
 @Epic("Бродилка")
-public class ExapmleTest extends BaseSetUp {
+class ExampleTest extends BaseSetUp {
+    @DisplayName("")
+    @Test
+    public void testList() {
+        ArrayList<String> sport = new ArrayList<String>();
+        sport.add("футбол");
+        sport.add("лыжи");
+        sport.add("баскет");
+        System.out.println(sport.get(1));
+        System.out.println(sport.size());
+        System.out.println(sport.indexOf("лыжи"));
+    }
 
     @DisplayName("Открыть Спорт")
     @Test
